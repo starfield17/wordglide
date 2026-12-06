@@ -190,7 +190,7 @@ portable archive metadata. Python 3.11+ is required only for maintainer scripts.
 Update packs by unpacking to a new directory and restarting with `--data`, or by
 replacing the adjacent pack while the application is stopped.
 
-Code: MIT. Data: its original licenses and attribution; see [THIRD_PARTY.md](../THIRD_PARTY.md).
+Code: BSD-3-Clause. Data: its original licenses and attribution; see [THIRD_PARTY.md](../THIRD_PARTY.md).
 
 ## Data publication prerequisite
 

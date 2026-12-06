@@ -33,6 +33,6 @@ and ranking metadata are our modifications. No definitions or examples were
 generated. The sample is not a complete dictionary.
 
 For redistribution, keep the manifest, source links, embedded notices, and these
-attributions with the data. The repository's MIT code license does not replace
+attributions with the data. The repository's BSD-3-Clause code license does not replace
 data licensing. Rust dependency versions are recorded in Cargo.lock; crates
 retain their own licenses.

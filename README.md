@@ -90,7 +90,7 @@ navigation, and dictionary verification.
 - [Performance measurements](doc/PERFORMANCE.md)
 - [Changelog](CHANGELOG.md)
 
-Code is [MIT licensed](LICENSE). Dictionary data retains its source licenses
+Code is [BSD-3-Clause licensed](LICENSE). Dictionary data retains its source licenses
 and attribution; see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Thanks to [404Simon/tuidict](https://github.com/404Simon/tuidict) and its author

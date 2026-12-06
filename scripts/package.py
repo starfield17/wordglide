@@ -182,7 +182,7 @@ def release_notes(tag, manifest):
         f"Dictionary: {description}; snapshot {snapshot}; "
         f"{manifest['candidate_count']:,} entries; schema {manifest['schema_version']}. "
         "Old formats must be replaced. Run `wordglide --verify-data` for full verification.\n\n"
-        "Code is MIT. Dictionary and frequency data retain their original licenses; "
+        "Code is BSD-3-Clause. Dictionary and frequency data retain their original licenses; "
         "see THIRD_PARTY.md in the program and dictionary archives.\n"
     )
 
